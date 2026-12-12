@@ -1,8 +1,8 @@
 # survey_raw_data
 
-โค้ดจาก Colab notebook `ads_survey.ipynb` แยกเป็นไฟล์ละหัวข้อ data ตามลำดับเซลล์ในโน้ตบุ๊ก ลบคอมเมนต์ อีโมจิ อีเมล และ key ออกแล้ว
+โค้ดจาก Colab notebook `ads_survey.ipynb`
 
-รันใน Google Colab ตามลำดับเลขไฟล์ เพราะไฟล์หลังใช้ตัวแปรจากไฟล์ก่อนหน้า (เช่น `CONFIG`, `result`, `df`) ติดตั้งแพ็กเกจจาก `requirements.txt` ก่อน และใส่อีเมลของคุณเองใน `META_CONTACT_EMAIL` ก่อนดึงข้อมูลจาก SEC
+ติดตั้งแพ็กเกจจาก `requirements.txt` ก่อน และใส่อีเมลของผู้ใช้เองใน `META_CONTACT_EMAIL` ก่อนดึงข้อมูลจาก SEC
 
 | ไฟล์ | หัวข้อในโน้ตบุ๊ก | จำนวนเซลล์ |
 |---|---|---|
